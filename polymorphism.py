@@ -13,6 +13,8 @@ class Teacher(Person):
     def introduce(self):  #override person.introduce
         print(f'{self.name},Iam {self.age} , I teach {self.subject} ')
 
+
+
 people =[
     Student("John", 25),
     Teacher("Mr.Peter", 87, 'Python'),
